@@ -47,4 +47,4 @@ ifBlockAhead("stone", function()
 end)
 ```
 
-Note that this could be shortened to `ifBlockAhead("stone", destroyBlock)` because functions (i.e. `destroyBlock`) are threatened as values in Lua.
+Note that this could be shortened to `ifBlockAhead("stone", destroyBlock)` because functions (i.e. `destroyBlock`) are treated as values in Lua.

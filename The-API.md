@@ -1,4 +1,3 @@
-## The API
 In addition to the things that Lua provides (loops, conditions, variables, ...), EduCraft
 provides the following functions. They all work relative to the current position of
 the bot.

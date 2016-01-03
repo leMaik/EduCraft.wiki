@@ -48,3 +48,28 @@ end)
 ```
 
 Note that this could be shortened to `ifBlockAhead("stone", destroyBlock)` because functions (i.e. `destroyBlock`) are treated as values in Lua.
+
+### Blocks
+| Block         | String value for your code |
+| ------------- | -------------------------- |
+| Bedrock       | `"bedrock"`                |
+| Bricks        | `"bricks"`                 |
+| Coal ore      | `"oreCoal"`                |
+| Dirt          | `"dirt"`                   |
+| Emerald ore   | `"oreEmerald"`             |
+| Farmland      | `"farmland"`               |
+| Glass         | `"glass"`                  |
+| Gold ore      | `"oreGold"`                |
+| Grass         | `"grass"`                  |
+| Gravel        | `"gravel"`                 |
+| Hardened clay | `"clayHardened"`           |
+| Iron ore      | `"oreIron"`                |
+| Lapis ore     | `"oreLapis"`               |
+| Lava          | `"lava"`                   |
+| Acacia log    | `"logAcacia"`              |
+| Redstone ore  | `"oreRedstone"`            |
+| Sand          | `"sand"`                   |
+| Sandstone     | `"sandstone"`              |
+| Stone         | `"stone"`                  |
+| TNT           | `"tnt"`                    |
+| White wool    | `"wool"`                   |

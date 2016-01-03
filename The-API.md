@@ -1,0 +1,51 @@
+## The API
+In addition to the things that Lua provides (loops, conditions, variables, ...), EduCraft
+provides the following functions. They all work relative to the current position of
+the bot.
+
+### Moving the bot
+
+#### `moveForward()`
+Moves the bot one block forward. If there is a solid block or an entity in front of the bot, it will not move. The bot will fall down if there are non-solid blocks below it.  
+Also, it won't move if the new position would be outside the environment.
+
+#### `turnLeft()`
+Turns the bot 90 degrees to the left.
+
+#### `turnRight()`
+Turns the bot 90 degrees to the right.
+
+### Placing and destroying blocks
+
+#### `placeBlock(block)`
+Places a block at the bot's location, moving the bot one block up. If the block would be outside the environment, it is not placed.  
+The `block` parameter is a string that determines the block type. See the list below for possible values.
+
+#### `placeBlockAhead(block)`
+Like `placeBlock(block)`, but places the block in front of the bot.
+
+#### `destroyBlock()`
+Destroys the block in front of the bot.
+
+### Miscellaneous
+
+#### `placeTorch()`
+Places a torch at the bot's current location.
+
+#### `plantCrop()`
+Plants wheat at the bot's current location. This only works if the bot is standing on farmland.
+
+#### `shear()`
+Shears the sheep in front of the bot, if there is one.
+
+#### `ifBlockAhead(block, function)`
+Checks if the block in front of the bot has the given type (`block` is a string, as in `placeBlock(block)`). If the block has that type, the `function` is invoked.
+
+```lua
+-- Destroy the block in front of the bot, if it's a stone block
+ifBlockAhead("stone", function()
+  destroyBlock()
+end)
+```
+
+Note that this could be shortened to `ifBlockAhead("stone", destroyBlock)` because functions (i.e. `destroyBlock`) are threatened as values in Lua.

@@ -1,4 +1,4 @@
-**Note:** This is pretty advanced. If you have some programming experience, go on. If you are new here, you may want to first get known to [[the basic API | The API]]] and return later. :wink: 
+**Note:** This is pretty advanced. If you have some programming experience, go on. If you are new here, you may want to first get known to [[the basic API | The API]] and return later. :wink: 
 
 EduCraft allows you to create modules with signed books. Modules are a way to re-use code, i.e. you could create your own library for EduCraft.
 

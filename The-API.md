@@ -12,7 +12,11 @@ Also, it won't move if the new position would be outside the environment.
 Turns the bot 90 degrees to the left.
 
 #### `turnRight()`
-Turns the bot 90 degrees to the right.
+Turns the bot 90 degrees to the right. If there is a solid block or an entity on that block, the bot will not move. The bot will fall down if there are non-solid blocks below it.  
+Also, it won't move if the new position would be outside the environment.
+
+#### `jump()`
+Makes the bot jump on the block ahead of it. 
 
 ### Placing and destroying blocks
 
@@ -37,6 +41,9 @@ Plants wheat at the bot's current location. This only works if the bot is standi
 #### `shear()`
 Shears the sheep in front of the bot, if there is one.
 
+#### `attack()`
+Attacks the entity in front of the bot, if there is one. Attack damage is the same as with a diamond sword (:heart: x4)
+
 #### `ifBlockAhead(block, function)`
 Checks if the block in front of the bot has the given type (`block` is a string, as in `placeBlock(block)`). If the block has that type, the `function` is invoked.
 
@@ -48,6 +55,9 @@ end)
 ```
 
 Note that this could be shortened to `ifBlockAhead("stone", destroyBlock)` because functions (i.e. `destroyBlock`) are treated as values in Lua.
+
+#### `wait(delay)`
+Waits for the given delay (in milliseconds). E.g. this is handy to wait for falling sand or floating water.
 
 ### Blocks
 | Block         | String value for your code |

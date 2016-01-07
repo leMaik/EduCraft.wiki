@@ -42,7 +42,7 @@ Plants wheat at the bot's current location. This only works if the bot is standi
 Shears the sheep in front of the bot, if there is one.
 
 #### `attack()`
-Attacks the entity in front of the bot, if there is one. Attack damage is the same as with a diamond sword (:heart: x4)
+Attacks the entity in front of the bot, if there is one. Attack damage is the same as with a diamond sword (:heart:x4).
 
 #### `ifBlockAhead(block, function)`
 Checks if the block in front of the bot has the given type (`block` is a string, as in `placeBlock(block)`). If the block has that type, the `function` is invoked.

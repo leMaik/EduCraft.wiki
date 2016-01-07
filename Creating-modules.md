@@ -1,9 +1,9 @@
-**Note:** This is pretty advanced. If you have some programming experience, go on. If you are new here, you may want to first get known to [[the basic API | The API]] and return later. :wink: 
+**Note:** This is pretty advanced. If you have some programming experience, read on. If you are new to programming, you may want to get known to [[the basic API | The API]] first and return later. :wink: 
 
 EduCraft allows you to create modules with signed books. Modules are a way to re-use code, i.e. you could create your own library for EduCraft.
 
 ## Creating a module
-To create a module, simply write a book of code and sign it. The name if the signed book will be the name of the module.  
+To create a module, simply write a book of code and sign it. The name of the signed book will be the name of the module.  
 Modules may contain any code and will be run once when it is used (see below).
 
 The following module exports a small utility function to build a wall.

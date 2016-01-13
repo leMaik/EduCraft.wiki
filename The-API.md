@@ -65,12 +65,12 @@ Sends a log message to the player that started the bot.
 ### The global `bot` variable
 The global variable `bot` contains information about the location of the bot. It is updated whenever the bot moves. Note that this variable may be extended in future versions.
 
-| Property       | Description                                                               |
-| -------------- | --------------------------------------------------------------------------|
-| `bot.x`        | x-location of the bot, relative to the environment                        |
-| `bot.y`        | y-location of the bot, relative to the environment                        |
-| `bot.z`        | z-location of the bot, relative to the environment                        |
-| `bot.drection` | viewing direction of the bot (`"north"`, `"east"`, `"south"` or `"west"`) |
+| Property        | Description                                                               |
+| --------------- | --------------------------------------------------------------------------|
+| `bot.x`         | x-location of the bot, relative to the environment                        |
+| `bot.y`         | y-location of the bot, relative to the environment                        |
+| `bot.z`         | z-location of the bot, relative to the environment                        |
+| `bot.direction` | viewing direction of the bot (`"north"`, `"east"`, `"south"` or `"west"`) |
 
 ### Blocks
 | Block         | String value for your code |

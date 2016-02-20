@@ -20,15 +20,16 @@ Makes the bot jump on the block ahead of it.
 
 ### Placing and destroying blocks
 
-#### `placeBlock(block)`
+#### `placeBlock(block[, forwardBackward = 0[, upDown = 0]])`
 Places a block at the bot's location, moving the bot one block up. If the block would be outside the environment, it is not placed.  
 The `block` parameter is a string that determines the block type. See the list below for possible values.
+The two parameters `forwardBackward` and `upDown` are optional and can be used to specify where to place the block. For example, `placeBlock("stone", 1, 2)` would place a stone block ahead of the bot, two blocks above the ground. `forwardBackward` must be either 0 or 1, `upDown` must be between -1 and 2 (inclusive).
 
 #### `placeBlockAhead(block)`
-Like `placeBlock(block)`, but places the block in front of the bot.
+Like `placeBlock(block)`, but places the block in front of the bot. This is an alias for `placeBlock(block, 1, 0)`.
 
-#### `destroyBlock()`
-Destroys the block in front of the bot.
+#### `destroyBlock([forwardBackward = 1[, upDown = 0]])`
+Destroys the block in front of the bot. The two parameters `forwardBackward` and `upDown` work as for `placeBlock`, except that `forwardBackward` defaults to 1.
 
 ### Miscellaneous
 
@@ -62,6 +63,14 @@ Waits for the given delay (in milliseconds). E.g. this is handy to wait for fall
 #### `log(message)`
 Sends a log message to the player that started the bot.
 
+#### `assert(assertion[, message])`
+Displays an error message (the specified message, if any) and stops the program if `assertion` is `false`.  
+For example, this can be used to write programs that require a certain height:
+
+```lua
+assert(environment.height >= 10, "This environment is too small, minimum height is 10.")
+```
+
 ### The global `bot` variable
 The global variable `bot` contains information about the location of the bot. It is updated whenever the bot moves. Note that this variable may be extended in future versions.
 
@@ -71,6 +80,17 @@ The global variable `bot` contains information about the location of the bot. It
 | `bot.y`         | y-location of the bot, relative to the environment                        |
 | `bot.z`         | z-location of the bot, relative to the environment                        |
 | `bot.direction` | viewing direction of the bot (`"north"`, `"east"`, `"south"` or `"west"`) |
+
+
+### The global `environment` variable
+The global variable `environment` contains information about the environment the program is running in. Note that this variable may be extended in future versions.
+
+| Property             | Description                                                               |
+| -------------------- | --------------------------------------------------------------------------|
+| `environment.width`  | the width (east-west) of the environment                                  |
+| `environment.length` | the length (north-south) of the environment                               |
+| `environment.height` | the height of the environment                                             |
+| `environment.mode`   | the mode of the environment, either `"survival"` or `"creative"`          |
 
 ### Blocks
 | Block         | String value for your code |

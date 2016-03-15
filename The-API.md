@@ -39,6 +39,9 @@ Places a torch at the bot's current location.
 #### `plantCrop()`
 Plants wheat at the bot's current location. This only works if the bot is standing on farmland.
 
+#### `fellTree()`
+Fells the tree in front of the bot, including leaves. Only blocks above or at the bot's height are removed.
+
 #### `shear()`
 Shears the sheep in front of the bot, if there is one.
 
